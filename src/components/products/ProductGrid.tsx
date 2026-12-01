@@ -1,0 +1,4 @@
+import { Link } from "react-router-dom";import { products,comingSoonSlots } from "../../data/site";import { Card,Grid,Reveal,Tag } from "../ui/ui";
+export default function ProductGrid(){return(<Grid>{products.map(p=>(<Reveal key={p.slug}><Card><Tag>{p.status}</Tag><h3 className="text-xl font-bold">{p.name} <span className="text-base font-semibold text-slate">by ZEVQIA</span></h3><p className="mb-3 text-xs font-semibold text-slate">{p.category}</p><p className="mb-5 text-slate">{p.description}</p>
+<Link to={`/products/${p.slug}`} className="inline-block rounded-full bg-brand px-5 py-2.5 text-sm font-bold text-white hover:bg-blue-600">Explore Product</Link></Card></Reveal>))}
+{Array.from({length:comingSoonSlots}).map((_,i)=>(<Reveal key={i} delay={.1}><Card dashed><Tag>Coming Soon</Tag><h3 className="text-xl font-bold text-slate">Future Product</h3><p className="mt-2 text-slate">Details will be shared when available.</p></Card></Reveal>))}</Grid>);}

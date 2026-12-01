@@ -1,0 +1,6 @@
+import { useSeo } from "../lib/seo";import { cardioSections } from "../data/site";import { Btn,Card,Grid,PageHero,Reveal,Section } from "../components/ui/ui";import { Link } from "react-router-dom";
+export default function CardioGuard(){useSeo("CardioGuard by ZEVQIA","CardioGuard is a prototype cardiovascular health trend concept from ZEVQIA Technologies.");
+return(<><PageHero eyebrow="CardioGuard by ZEVQIA · Digital Health Intelligence" title="Understand Your Cardiovascular Trends." text="CardioGuard is an AI-assisted cardiovascular health monitoring concept that brings together longitudinal health data, personal baselines and established cardiovascular risk factors to support preventive awareness and clinical follow-up.">
+<p className="mt-6 inline-block rounded-xl border border-brand/40 bg-blue-50 px-4 py-2 text-sm font-bold text-brand">Prototype — Not a Medical Diagnostic Device.</p><div className="mt-6"><Btn to="/contact">Discuss a Collaboration</Btn></div></PageHero>
+<Section><Grid>{cardioSections.map(([a,b])=><Reveal key={a}><Card><h3 className="mb-2 text-lg font-bold">{a}</h3><p className="text-slate">{b}</p></Card></Reveal>)}</Grid>
+<p className="mt-8 text-sm text-slate">CardioGuard is one product developed under ZEVQIA Technologies. <Link className="text-brand underline" to="/products">See all products</Link>.</p></Section></>);}

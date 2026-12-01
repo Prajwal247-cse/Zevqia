@@ -1,0 +1,3 @@
+import { useSeo } from "../lib/seo";import { ventures } from "../data/site";import { Card,Grid,PageHero,Reveal,Section,Tag } from "../components/ui/ui";
+export default function Ventures(){useSeo("Ventures | ZEVQIA Technologies","ZEVQIA intends to build multiple independent technology ventures.");
+return(<><PageHero eyebrow="Ventures" title="Building Beyond Boundaries." text="ZEVQIA intends to create and develop multiple independent technology products and ventures."/><Section><Grid>{ventures.map(([a,s,d])=><Reveal key={a}><Card><Tag>{s}</Tag><h3 className="mb-2 text-lg font-bold">{a}</h3><p className="text-slate">{d}</p></Card></Reveal>)}</Grid></Section></>);}
