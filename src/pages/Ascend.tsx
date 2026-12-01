@@ -1,0 +1,6 @@
+import { useSeo } from "../lib/seo";import { ascendSections } from "../data/site";import { Btn,Card,Grid,PageHero,Reveal,Section } from "../components/ui/ui";import { Link } from "react-router-dom";
+export default function Ascend(){useSeo("Ascend by ZEVQIA","Ascend is an intelligent operations platform concept from ZEVQIA Technologies.");
+return(<><PageHero eyebrow="Ascend by ZEVQIA · Intelligent Enterprise Platform" title="From Fragmented Data to Clear Direction." text="Ascend is an intelligent operations platform concept that brings business data together, highlights meaningful trends and supports decisions with explainable insight — so teams can act on one shared picture.">
+<p className="mt-6 inline-block rounded-xl border border-brand/40 bg-blue-50 px-4 py-2 text-sm font-bold text-brand">In Development — Early Prototype.</p><div className="mt-6 flex flex-wrap gap-3"><Btn to="/contact">Discuss a Collaboration</Btn><Btn to="/products" outline>See All Products</Btn></div></PageHero>
+<Section><Grid>{ascendSections.map(([a,b])=><Reveal key={a}><Card><h3 className="mb-2 text-lg font-bold">{a}</h3><p className="text-slate">{b}</p></Card></Reveal>)}</Grid>
+<p className="mt-8 text-sm text-slate">Ascend is one product developed under ZEVQIA Technologies. <Link className="text-brand underline" to="/products">See all products</Link>.</p></Section></>);}
